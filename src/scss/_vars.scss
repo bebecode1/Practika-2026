@@ -1,12 +1,31 @@
-// если вы хотите использовать sass-переменные - удалите root
-// colors
+// Если вы не хотите использовать sass-переменные - удалите root
+// colors — палитра из макета Figma
 :root {
   // base
-  --font-family: "Open Sans", sans-serif;
-  --content-width: 1170px;
-  --container-offset: 15px;
+  --font-family: "Inter", "Arial", sans-serif;
+  --font-serif: "Abhaya Libre", "Georgia", serif;
+  --font-logo-menu: "Source Serif 4", "Georgia", serif;
+  --content-width: 1288px;
+  --container-offset: 20px;
   --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
 
   // colors
-  --light-color: #fff;
+  --bg: #f4f0e7;
+  --bg-card: #fffcf6;
+  --dark: #17231d;
+  --green: #30463a;
+  --text: #25332c;
+  --logo: #202a24;
+  --muted: #7c8179;
+  --accent: #b97856;
+  --beige: #e6d5be;
+  --beige-dark: #d6bd98;
+  --light: #faf6f1;
+  --footer-text: #f8efef;
+  --white: #fff;
+
+  // radii
+  --radius: 16px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
 }
