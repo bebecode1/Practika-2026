@@ -1,0 +1,44 @@
+<!-- ================= HERO / СЛАЙДЕР ================= -->
+<section class="hero" id="top" aria-label="Главный баннер">
+  <div class="hero__slider slider" data-slider data-slider-autoplay="6000">
+    <div class="slider__track" data-slider-track>
+      <div class="slide hero__slide" data-slider-slide>
+        <picture class="hero__picture">
+          <source media="(max-width: 576px)" srcset="img/hero-mobile.jpg">
+          <source media="(max-width: 1024px)" srcset="img/hero-tablet.jpg">
+          <img class="hero__img" src="img/hero-desktop.jpg" alt="Загородный клуб SOMA у воды" width="2880" height="1320">
+        </picture>
+        <div class="hero__content">
+          <h1 class="hero__title">Место, где можно<br>замедлиться</h1>
+          <p class="hero__text">Дома у воды, баня и горячие чаны — пространство для перезагрузки.</p>
+          <a class="btn btn--beige hero__btn" href="#houses">ВЫБРАТЬ ДОМ</a>
+        </div>
+      </div>
+
+      <div class="slide hero__slide" data-slider-slide>
+        <picture class="hero__picture">
+          <source media="(max-width: 576px)" srcset="img/hero-2-mobile.jpg">
+          <source media="(max-width: 1024px)" srcset="img/hero-2-tablet.jpg">
+          <img class="hero__img" src="img/hero-2-desktop.jpg" alt="Дома LUNA, OKO и ATOM на территории клуба" width="1280" height="720">
+        </picture>
+        <div class="hero__content">
+          <h1 class="hero__title">Место, которое<br>вдохновляет</h1>
+          <p class="hero__text">Природа, тишина и комфорт — всё для настоящего отдыха.</p>
+          <a class="btn btn--beige hero__btn" href="#houses">СМОТРЕТЬ ДОМА</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider__controls hero__controls">
+      <div class="slider__dots" data-slider-dots></div>
+      <div class="slider__arrows">
+        <button class="slider__arrow" type="button" aria-label="Предыдущий слайд" data-slider-prev>
+          <span aria-hidden="true">‹</span>
+        </button>
+        <button class="slider__arrow" type="button" aria-label="Следующий слайд" data-slider-next>
+          <span aria-hidden="true">›</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
