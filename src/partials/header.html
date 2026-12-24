@@ -1,25 +1,22 @@
 <header class="header">
-    <div class="header__inner">
-      <nav class="header__list" id="nav">
-        <li><a href="#houses" class="header__link">Проживание</a></li>
-        <li><a href="#spa" class="header__link">Бани и чаны</a></li>
-        <li><a href="#nature" class="header__link">Активности</a></li>
-        <li><a href="#map" class="header__link">Территория</a></li>
-        <li><a href="#contacts" class="header__link">Контакты</a></li>
-        <!-- Кнопка видна только в открытом мобильном меню -->
-        <a href="#booking" class="mobile-booking-btn">Забронировать</a>
-      </nav>
+  <div class="header__inner">
+    <nav class="nav" aria-label="Основная навигация">
+      <a class="nav__link" href="#houses">Проживание</a>
+      <a class="nav__link" href="#spa">Бани и чаны</a>
+      <a class="nav__link" href="#nature">Активности</a>
+      <a class="nav__link" href="#map">Территория</a>
+      <a class="nav__link" href="#contacts">Контакты</a>
+    </nav>
 
-      <div class="logo">SOMA</div>
+    <a class="logo" href="#top" aria-label="SOMA — на главную">Soma</a>
 
-      <div class="header__right">
-        <a href="#booking" class="btn header__btn">Забронировать</a>
-        <button class="btn-reset burger"
-            aria-label="Открыть меню"
-            aria-expanded="false"
-            data-burger>
-          <span class="burger__line"></span>
-        </button>
-      </div>
+    <div class="header__right">
+      <a class="btn btn--green header__btn" href="#booking">ЗАБРОНИРОВАТЬ</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu" data-burger>
+        <span class="burger__line" aria-hidden="true"></span>
+        <span class="burger__line" aria-hidden="true"></span>
+        <span class="burger__line" aria-hidden="true"></span>
+      </button>
     </div>
-  </header>
+  </div>
+</header>
