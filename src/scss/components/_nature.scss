@@ -47,3 +47,67 @@
   line-height: 1.36;
   color: #000;
 }
+
+@include tablet {
+  .nature {
+    padding-top: 78px;
+  }
+
+  .nature__title {
+    margin-bottom: 27px;
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .nature__rows {
+    gap: 30px;
+  }
+
+  .nature__row {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .nature__row--reverse {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .nature__text p {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+}
+
+@include mobile {
+  .nature {
+    padding-top: 29px;
+  }
+
+  .nature__title {
+    margin-bottom: 2px;
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .nature__rows {
+    gap: 33px;
+  }
+
+  .nature__row {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .nature__row--reverse {
+    align-items: start;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .nature__text p {
+    font-weight: 500;
+    font-size: 8px;
+    line-height: 1.35;
+  }
+}

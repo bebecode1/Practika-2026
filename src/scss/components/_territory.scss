@@ -14,10 +14,11 @@
 
 .territory__head {
   margin-bottom: 4px;
+  padding-left: 28px;
 }
 
 .territory__eyebrow {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   font-weight: 700;
   font-size: 20px;
   line-height: 1.2;
@@ -58,4 +59,75 @@
   line-height: 1.2;
   white-space: nowrap;
   color: var(--text);
+}
+
+@include tablet {
+  .territory {
+    padding-top: 89px;
+  }
+
+  .territory__title {
+    font-size: 26px;
+  }
+
+  .territory__head {
+    margin: 0;
+    padding: 27px 0 0 9px;
+  }
+
+  .territory__eyebrow {
+    margin-bottom: 3px;
+    font-size: 13px;
+  }
+
+  .territory__subtitle {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .territory__map {
+    border-radius: 14px;
+  }
+
+  .territory__img {
+    aspect-ratio: 704 / 300;
+  }
+
+  .territory__label {
+    font-size: 6px;
+    line-height: 1.2;
+  }
+}
+
+@include mobile {
+  .territory {
+    padding-top: 41px;
+  }
+
+  .territory__title {
+    font-size: 16px;
+  }
+
+  .territory__head {
+    padding: 14px 0 0 9px;
+  }
+
+  .territory__eyebrow {
+    margin-bottom: 0;
+    font-size: 8px;
+    line-height: 1.25;
+  }
+
+  .territory__subtitle {
+    font-size: 13px;
+    line-height: 1.2;
+  }
+
+  .territory__img {
+    aspect-ratio: 352 / 220;
+  }
+
+  .territory__labels {
+    display: none;
+  }
 }

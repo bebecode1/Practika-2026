@@ -5,11 +5,15 @@
   background-color: var(--dark);
 }
 
+.contact {
+  padding-bottom: 50px;
+}
+
 .contact__box {
   display: flex;
   flex-direction: column;
   border-radius: var(--radius-lg);
-  padding: 26px 37px;
+  padding: 29px 37px 20px;
   min-height: 209px;
   color: var(--light);
   background-color: var(--green);
@@ -53,5 +57,67 @@
   &:hover {
     text-decoration-color: var(--beige-dark);
     color: var(--beige-dark);
+  }
+}
+
+@include tablet {
+  .band {
+    margin: 20px 0 32px;
+    height: 83px;
+  }
+
+  .contact {
+    padding-bottom: 32px;
+  }
+
+  .contact__box {
+    padding: 28px 31px 20px;
+    min-height: 210px;
+  }
+
+  .contact__eyebrow {
+    margin-bottom: 11px;
+    font-size: 10px;
+  }
+
+  .contact__title {
+    margin-bottom: 24px;
+    font-size: 22px;
+  }
+
+  .contact__info {
+    font-size: 15px;
+    line-height: 1.35;
+  }
+}
+
+@include mobile {
+  .band {
+    margin: 19px 0;
+    height: 70px;
+  }
+
+  .contact {
+    padding-bottom: 19px;
+  }
+
+  .contact__box {
+    padding: 34px 18px 16px;
+    min-height: 141px;
+  }
+
+  .contact__eyebrow {
+    margin-bottom: 6px;
+    font-size: 10px;
+  }
+
+  .contact__title {
+    margin-bottom: 8px;
+    font-size: 13px;
+  }
+
+  .contact__info {
+    font-size: 10px;
+    line-height: 1.4;
   }
 }

@@ -8,9 +8,9 @@
   display: grid;
   column-gap: 60px;
   grid-template-columns: minmax(0, 1fr) 222px 144px;
-  padding-top: 146px;
-  padding-right: 90px;
-  padding-bottom: 90px;
+  padding-top: 120px;
+  padding-right: 73px;
+  padding-bottom: 120px;
 }
 
 .footer__socials {
@@ -37,11 +37,11 @@
 }
 
 .footer__note {
-  margin: 0;
+  margin: 32px 0 0;
   max-width: 410px;
   font-weight: 400;
   font-size: 32px;
-  line-height: 1.15;
+  line-height: 1;
   color: var(--footer-text);
 }
 
@@ -52,7 +52,7 @@
 }
 
 .footer__heading {
-  margin: 0 0 24px;
+  margin: 0 0 26px;
   font-weight: 700;
   font-size: 24px;
   line-height: 1.33;
@@ -77,4 +77,103 @@
 
 .footer__link--light {
   font-weight: 300;
+}
+
+@include tablet {
+  .footer {
+    background-color: #1e2b24;
+  }
+
+  .footer__inner {
+    column-gap: 36px;
+    grid-template-columns: minmax(0, 1fr) 134px 90px;
+    padding: 96px 46px 35px 44px;
+  }
+
+  .footer__socials {
+    max-width: 324px;
+  }
+
+  .footer__social {
+    font-size: 32px;
+
+    & + & {
+      margin-top: 14px;
+    }
+  }
+
+  .footer__note {
+    margin-top: 14px;
+    max-width: 324px;
+    font-size: 32px;
+    line-height: 1.05;
+  }
+
+  .footer__heading {
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .footer__link {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .footer__col--houses .footer__heading {
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+
+  .footer__col--houses .footer__link {
+    line-height: 1.4;
+  }
+}
+
+@include mobile {
+  .footer__inner {
+    column-gap: 24px;
+    grid-template-columns: minmax(0, 1fr) 75px 60px;
+    padding: 34px 24px 24px 22px;
+    min-height: 176px;
+  }
+
+  .footer__socials {
+    max-width: 161px;
+  }
+
+  .footer__social {
+    font-size: 14px;
+    line-height: 1.4;
+
+    & + & {
+      margin-top: 2px;
+    }
+  }
+
+  .footer__note {
+    margin-top: 8px;
+    max-width: none;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .footer__heading {
+    margin-bottom: 6px;
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .footer__link {
+    font-size: 10px;
+    line-height: 1.6;
+  }
+
+  .footer__col--houses .footer__heading {
+    margin-bottom: 6px;
+  }
+
+  .footer__col--houses .footer__link {
+    line-height: 1.4;
+  }
 }

@@ -127,3 +127,110 @@
 .spa__dots {
   margin-top: 23px;
 }
+
+@include tablet {
+  .spa {
+    padding-top: 66px;
+  }
+
+  .spa__title {
+    margin-bottom: 0;
+    font-size: 26px;
+  }
+
+  .spa__track {
+    gap: 16px;
+  }
+
+  .spa__slide {
+    flex-basis: calc((100% - 16px) / 2);
+    border-radius: 14px;
+    height: 364px;
+  }
+
+  .spa__caption {
+    left: 18px;
+    right: 18px;
+    bottom: 16px;
+  }
+
+  .spa__name {
+    font-size: 18px;
+  }
+
+  .spa__desc {
+    display: none;
+  }
+
+  .spa__arrow {
+    top: 176px;
+  }
+
+  .spa__arrow--prev {
+    left: -14px;
+  }
+
+  .spa__arrow--next {
+    right: -14px;
+  }
+
+  .spa__dots {
+    margin-top: 16px;
+  }
+}
+
+@include mobile {
+  .spa {
+    padding-top: 22px;
+  }
+
+  .spa__title {
+    display: none;
+  }
+
+  .spa__title-mobile {
+    display: block;
+    margin: 0 0 0 7px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.2;
+    color: var(--text);
+  }
+
+  .spa__viewport {
+    overflow: visible;
+  }
+
+  // На мобильном оба слайда показываются как статичная колонка
+  .spa__track {
+    flex-direction: column;
+    transform: none;
+    transition: none;
+    will-change: auto;
+    gap: 20px;
+  }
+
+  .spa__slide {
+    flex: 0 0 auto;
+    border-radius: 14px;
+    width: 100%;
+    height: 190px;
+  }
+
+  .spa__caption {
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
+  }
+
+  .spa__name {
+    font-weight: 400;
+    font-size: 14px;
+  }
+
+  .spa__desc,
+  .spa__arrow,
+  .spa__dots {
+    display: none;
+  }
+}

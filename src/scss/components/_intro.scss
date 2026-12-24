@@ -1,0 +1,26 @@
+// ================= ВСТУПЛЕНИЕ (ТОЛЬКО ПЛАНШЕТ) =================
+.intro {
+  display: none;
+}
+
+@include tablet {
+  .intro {
+    display: block;
+    padding-top: 83px;
+  }
+
+  .intro__text {
+    margin: 0 auto;
+    max-width: 680px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.48;
+    color: #000;
+  }
+}
+
+@include mobile {
+  .intro {
+    display: none;
+  }
+}

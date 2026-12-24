@@ -134,3 +134,88 @@
     background-color: rgba(23, 35, 29, 0.7);
   }
 }
+
+@include tablet {
+  .hero__slide {
+    height: 436px;
+  }
+
+  .hero__content {
+    left: 26px;
+    right: 26px;
+    bottom: 103px;
+  }
+
+  .hero__title {
+    margin-bottom: 49px;
+    font-size: 38px;
+  }
+
+  .hero__text {
+    margin-bottom: 54px;
+    max-width: 620px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.2;
+  }
+
+  .hero__btn {
+    padding: 0 12px;
+    width: 170px;
+    font-size: 12px;
+    background-color: var(--beige-dark);
+  }
+
+  .hero__controls {
+    right: 26px;
+    bottom: 24px;
+  }
+}
+
+@include mobile {
+  .hero__slide {
+    height: 500px;
+  }
+
+  .hero__content {
+    left: 20px;
+    right: 20px;
+    bottom: 116px;
+  }
+
+  .hero__title {
+    margin-bottom: 12px;
+    font-size: 32px;
+  }
+
+  .hero__text {
+    margin-bottom: 31px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.25;
+  }
+
+  .hero__btn {
+    padding: 0 10px;
+    width: 165px;
+    height: 42px;
+    min-height: 42px;
+    font-size: 12px;
+  }
+
+  .hero__controls {
+    right: 20px;
+    bottom: 18px;
+    gap: 14px;
+  }
+
+  .hero__controls .slider__dots {
+    gap: 10px;
+  }
+
+  .hero__controls .slider__arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 22px;
+  }
+}
