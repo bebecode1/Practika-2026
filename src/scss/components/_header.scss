@@ -1,1 +1,126 @@
 // ваш код
+/* ================= HEADER ================= */
+.header {
+  background: var(--bg);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 76px;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr auto 1fr;
+  grid-template-columns: 1fr auto 1fr;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.logo {
+  -ms-grid-column: 2;
+  grid-column: 2;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.nav {
+  -ms-grid-column: 1;
+  grid-column: 1;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 28px;
+  font-size: 15px;
+}
+
+.nav a:hover {
+  color: #2f6b5a;
+}
+
+.header__right {
+  -ms-grid-column: 3;
+  grid-column: 3;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  background: var(--dark);
+  color: #fff;
+}
+
+.btn--white {
+  background: #fff;
+  color: var(--dark);
+}
+
+/* Кнопка «Забронировать» видна только в мобильном меню */
+.mobile-booking-btn {
+  display: none;
+}
+
+/* Бургер по умолчанию скрыт (Desktop) */
+.burger {
+  @include burger;
+  display: none;
+  @include tablet {
+    display: block;
+  }
+  width: 42px;
+  height: 42px;
+  background: var(--dark);
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  gap: 5px;
+  position: relative;
+  z-index: 1000;
+}
+
+.burger span {
+  display: block;
+  height: 2px;
+  background: #fff;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.burger.active span:nth-child(1) {
+  -webkit-transform: translateY(7px) rotate(45deg);
+  -ms-transform: translateY(7px) rotate(45deg);
+  transform: translateY(7px) rotate(45deg);
+}
+
+.burger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+  -webkit-transform: translateY(-7px) rotate(-45deg);
+  -ms-transform: translateY(-7px) rotate(-45deg);
+  transform: translateY(-7px) rotate(-45deg);
+}
