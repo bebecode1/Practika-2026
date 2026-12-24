@@ -1,0 +1,49 @@
+// ================= АКТИВНОСТИ =================
+.nature {
+  padding-top: 44px;
+}
+
+.nature__title {
+  margin-bottom: 24px;
+}
+
+.nature__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 74px;
+}
+
+.nature__row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.14fr 1fr;
+  gap: 36px;
+}
+
+.nature__row--reverse {
+  grid-template-columns: 1.06fr 1fr;
+}
+
+.nature__media {
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.nature__img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.nature__row:hover .nature__img {
+  transform: scale(1.03);
+}
+
+.nature__text p {
+  margin: 0;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.36;
+  color: #000;
+}

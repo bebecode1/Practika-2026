@@ -1,0 +1,61 @@
+// ================= ТЕРРИТОРИЯ / КАРТА =================
+.territory {
+  padding-top: 94px;
+}
+
+.territory__title {
+  margin: 0;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.22;
+  text-align: center;
+  color: var(--logo);
+}
+
+.territory__head {
+  margin-bottom: 4px;
+}
+
+.territory__eyebrow {
+  margin: 0 0 8px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--accent);
+}
+
+.territory__subtitle {
+  font-size: 30px;
+}
+
+.territory__map {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background-color: #e6e1d6;
+}
+
+.territory__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 1288 / 536;
+}
+
+.territory__labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.territory__label {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--text);
+}
