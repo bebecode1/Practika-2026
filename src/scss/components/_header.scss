@@ -117,3 +117,10 @@
     left: 14px;
   }
 }
+
+// Размеры бургера из макета поверх дефолтов миксина
+.header .burger {
+  --burger-width: 26px;
+  --burger-height: 18px;
+  --burger-line-height: 2px;
+}
