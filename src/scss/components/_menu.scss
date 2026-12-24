@@ -1,0 +1,90 @@
+// ================= МОБИЛЬНОЕ МЕНЮ (ОВЕРЛЕЙ) =================
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 19px 32px 40px;
+  color: var(--white);
+  background-color: #1e2b24;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-12px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.menu--active {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
+}
+
+.menu__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.menu__logo {
+  font-family: var(--font-logo-menu);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.25;
+  color: var(--white);
+}
+
+.menu__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 0;
+  width: 36px;
+  height: 36px;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--white);
+  background-color: transparent;
+  transition: color 0.25s ease;
+  cursor: pointer;
+
+  &:hover {
+    color: var(--beige-dark);
+  }
+}
+
+.menu__nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 78px;
+  gap: 47px;
+}
+
+.menu__link {
+  font-weight: 500;
+  font-size: 23px;
+  line-height: 28px;
+  color: var(--white);
+  transition: color 0.25s ease;
+
+  &:hover {
+    color: var(--beige-dark);
+  }
+}
+
+.menu__btn {
+  align-self: flex-start;
+  margin-top: 124px;
+  padding: 0 16px;
+  width: 210px;
+  height: 42px;
+  font-weight: 700;
+  font-size: 15px;
+}

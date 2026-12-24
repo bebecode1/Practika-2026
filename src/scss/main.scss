@@ -1,9 +1,14 @@
-// базовые подключения
+// Подключение переменных и миксинов
 @import "vars";
 @import "mixins";
 @import "fonts";
 @import "settings";
 
-// подключения компонентов страницы
+// Подключение компонентов
+@import "./components/ui";
 @import "./components/header";
+@import "./components/menu";
+@import "./components/hero";
+@import "./components/houses";
+@import "./components/spa";
 @import "./components/footer";

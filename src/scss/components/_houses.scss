@@ -1,0 +1,46 @@
+// ================= ДОМА =================
+.houses {
+  padding-top: 84px;
+}
+
+.houses__title {
+  margin-bottom: 16px;
+}
+
+.houses__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.house__media {
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.house__img {
+  width: 100%;
+  height: 194px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.house:hover .house__img {
+  transform: scale(1.04);
+}
+
+.house__name {
+  margin: 20px 0 0;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--logo);
+}
+
+.house__desc {
+  margin: 4px 0 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--muted);
+}

@@ -1,126 +1,101 @@
-// ваш код
-/* ================= HEADER ================= */
+// ================= ШАПКА =================
 .header {
-  background: var(--bg);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+  position: relative;
+  z-index: 20;
+  background-color: var(--bg);
 }
 
 .header__inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 24px;
-  height: 76px;
-  display: -ms-grid;
   display: grid;
-  -ms-grid-columns: 1fr auto 1fr;
-  grid-template-columns: 1fr auto 1fr;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-}
-
-.logo {
-  -ms-grid-column: 2;
-  grid-column: 2;
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--dark);
+  grid-template-columns: 1fr auto 1fr;
+  margin: 0 auto;
+  padding: 0 56px 0 28px;
+  width: 100%;
+  min-height: 110px;
+  max-width: 1440px;
 }
 
 .nav {
-  -ms-grid-column: 1;
-  grid-column: 1;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  gap: 28px;
-  font-size: 15px;
+  flex-wrap: wrap;
+  justify-self: start;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--logo);
+  gap: 12px 32px;
 }
 
-.nav a:hover {
-  color: #2f6b5a;
+.nav__link {
+  transition: color 0.25s ease;
+
+  &:hover {
+    color: var(--accent);
+  }
+}
+
+.logo {
+  justify-self: center;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 1;
+  color: var(--logo);
 }
 
 .header__right {
-  -ms-grid-column: 3;
-  grid-column: 3;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
+  justify-self: end;
+  gap: 16px;
 }
 
-.btn {
-  display: inline-block;
-  padding: 11px 22px;
-  border-radius: 999px;
+.header__btn {
+  border-radius: 20px;
+  padding: 0 22px;
+  height: 40px;
+  min-height: 40px;
+  font-weight: 500;
   font-size: 14px;
-  font-weight: 600;
-  background: var(--dark);
-  color: #fff;
 }
 
-.btn--white {
-  background: #fff;
-  color: var(--dark);
-}
-
-/* Кнопка «Забронировать» видна только в мобильном меню */
-.mobile-booking-btn {
-  display: none;
-}
-
-/* Бургер по умолчанию скрыт (Desktop) */
+// Бургер (виден только на планшете и мобильном)
 .burger {
-  @include burger;
   display: none;
-  @include tablet {
-    display: block;
-  }
-  width: 42px;
-  height: 42px;
-  background: var(--dark);
-  border: none;
-  border-radius: 10px;
-  padding: 10px;
-  cursor: pointer;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-  -ms-flex-direction: column;
   flex-direction: column;
-  -webkit-box-pack: center;
-  -ms-flex-pack: center;
+  align-items: center;
   justify-content: center;
-  gap: 5px;
-  position: relative;
-  z-index: 1000;
+  border: none;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  background-color: transparent;
+  cursor: pointer;
+  gap: 6px;
 }
 
-.burger span {
+.burger__line {
   display: block;
+  border-radius: 2px;
+  width: 26px;
   height: 2px;
-  background: #fff;
-  -webkit-transition: 0.3s;
-  transition: 0.3s;
+  background-color: var(--logo);
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
-.burger.active span:nth-child(1) {
-  -webkit-transform: translateY(7px) rotate(45deg);
-  -ms-transform: translateY(7px) rotate(45deg);
-  transform: translateY(7px) rotate(45deg);
-}
+.burger--active {
+  .burger__line {
+    &:nth-child(1) {
+      transform: translateY(8px) rotate(45deg);
+    }
 
-.burger.active span:nth-child(2) {
-  opacity: 0;
-}
+    &:nth-child(2) {
+      opacity: 0;
+    }
 
-.burger.active span:nth-child(3) {
-  -webkit-transform: translateY(-7px) rotate(-45deg);
-  -ms-transform: translateY(-7px) rotate(-45deg);
-  transform: translateY(-7px) rotate(-45deg);
+    &:nth-child(3) {
+      transform: translateY(-8px) rotate(-45deg);
+    }
+  }
 }

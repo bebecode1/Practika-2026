@@ -1,0 +1,69 @@
+// Общие элементы интерфейса: кнопки, заголовки секций, точки слайдера
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 22px;
+  padding: 0 24px;
+  min-height: 42px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1;
+  text-align: center;
+  transition: background-color 0.25s ease, color 0.25s ease, opacity 0.25s ease;
+  cursor: pointer;
+}
+
+.btn--green {
+  color: var(--white);
+  background-color: var(--green);
+
+  &:hover {
+    background-color: #24372d;
+  }
+}
+
+.btn--beige {
+  color: var(--text);
+  background-color: var(--beige);
+
+  &:hover {
+    background-color: var(--beige-dark);
+  }
+}
+
+.section-title {
+  margin: 0;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.slider__dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.slider__dot {
+  border: 1px solid var(--green);
+  border-radius: 50%;
+  padding: 0;
+  width: 8px;
+  height: 8px;
+  background-color: transparent;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.2);
+  }
+}
+
+.slider__dot--active {
+  background-color: var(--green);
+}
